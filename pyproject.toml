@@ -1,0 +1,12 @@
+[project]
+name = "prefix-fetcher"
+version = "0.1.0"
+description = "Fetch IP prefixes for countries from RIR delegated files and BGP data"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+prefix-fetcher = "main:main"
